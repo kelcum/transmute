@@ -32,6 +32,7 @@ colors:
   dark-ink: "#e9ecf1"
   dark-slate: "#9ba3b0"
   dark-signal: "#2f5cf0"
+  dark-signal-press: "#244ad6"
   dark-danger: "#ff8579"
   dark-ok: "#63cf8e"
 typography:
@@ -129,6 +130,15 @@ components:
   card:
     backgroundColor: "{colors.folder-sheet}"
     rounded: "{rounded.r}"
+  tool-row:
+    textColor: "{colors.ink}"
+    typography: "{typography.title}"
+    padding: "14px 4px"
+  tool-icon:
+    backgroundColor: "{colors.cat-document-navy}"
+    textColor: "{colors.on-signal}"
+    rounded: "{rounded.tape}"
+    size: "34px"
   tray:
     backgroundColor: "{colors.sheet-recess}"
     rounded: "{rounded.r}"
@@ -164,7 +174,8 @@ The system rejects the gradient-headline, glowing-button, three-icon-card templa
 
 **Key Characteristics:**
 - One folder sheet per view, with index tabs joined to its top edge.
-- Label-maker tapes in flat category colours: tracked uppercase, 2px corners, a faint embossed bevel.
+- Label-maker tapes in flat category colours: tracked uppercase, 2px corners, no bevel or shadow.
+- The mark: an ink square with a cobalt circle rising off its top-right corner.
 - Cobalt only for primary action, focus, selection and the mark.
 - Lists divided by 1px rules instead of boxed cards.
 - Archivo 800 display, tabular numerals throughout.
@@ -174,7 +185,7 @@ The system rejects the gradient-headline, glowing-button, three-icon-card templa
 A cool neutral cabinet with one cobalt action colour and seven flat pressboard category colours.
 
 ### Primary
-- **Transmute Cobalt** (signal-cobalt): primary buttons, focus outline, text selection, caret, range and checkbox accents, progress fill, selected thumbnail ring, hover border on tool cards, and the right half of the mark. Pressed and hovered primary buttons darken to Cobalt Press. Dark mode uses a slightly lifted cobalt (dark-signal).
+- **Transmute Cobalt** (signal-cobalt): primary buttons, focus outline, text selection, caret, range and checkbox accents, progress fill, selected thumbnail ring, hovered tool-row titles, and the circle of the mark. Pressed and hovered primary buttons darken to Cobalt Press. Dark mode uses its own pair (dark-signal, dark-signal-press).
 
 ### Category (pressboard tapes)
 - **Image Violet** (cat-image-violet), **Video Red** (cat-video-red), **Audio Orange** (cat-audio-orange), **Document Navy** (cat-document-navy), **Spreadsheet Green** (cat-spreadsheet-green), **Data Yellow** (cat-data-yellow), **Archive Graphite** (cat-archive-graphite), and **Unfiled Grey** (cat-none) as the fallback. Assigned through a `data-cat` attribute that sets one `--cat` variable; tapes, ledger squares and outline chips all read from it. Identical in light and dark.
@@ -220,7 +231,7 @@ A cool neutral cabinet with one cobalt action colour and seven flat pressboard c
 
 A centred 1040px wrap holds the header, the tab strip, the folder sheet and the footer, with a fluid gutter of clamp(12px, 3vw, 32px). The sheet pads clamp(22px, 4vw, 44px) and drops to 20px 16px 24px under 760px. Index tabs are inset 14px further than the gutter so they sit on the sheet's top edge, and scroll horizontally on narrow screens rather than wrap.
 
-Content inside the sheet is left-aligned. Lists are rows divided by 1px top rules (facts, promos, format ledger, notes, result rows) rather than separate cards. Spacing steps in 4px multiples around 8, 12, 14 and 16px inside components; sections separate by clamp(40px, 6vh, 64px). Grids use auto-fill with minimum track widths (tool cards 260px, thumbnails 150px, settings 200px). At 760px the queue row reflows to two lines, the ledger and notes stack to one column, and sticky tool action bars hug the sheet edges.
+Content inside the sheet is left-aligned. Lists are rows divided by 1px top rules (promos, PDF tool list, format ledger, notes, result rows) rather than separate cards. Spacing steps in 4px multiples around 8, 12, 14 and 16px inside components; sections separate by clamp(40px, 6vh, 64px). Grids use auto-fill with minimum track widths (thumbnails 150px, settings 200px). At 760px the queue row reflows to two lines, the ledger and notes stack to one column, tabs tighten to 8px 9px at 0.82rem, and sticky tool action bars hug the sheet edges.
 
 ## Elevation & Depth
 
@@ -228,7 +239,6 @@ Flat by default. Depth comes from the folder metaphor: a lighter sheet on a dark
 
 ### Shadow Vocabulary
 - **Folder lift** (`0 1px 0 rgb(21 23 28 / 0.04), 0 18px 40px -28px rgb(21 23 28 / 0.45)`; dark: `0 1px 0 rgb(0 0 0 / 0.4), 0 18px 40px -26px rgb(0 0 0 / 0.9)`): only under the folder sheet.
-- **Tape emboss** (`inset 0 1px 0 rgb(255 255 255 / 0.22), inset 0 -1px 0 rgb(0 0 0 / 0.2)`): the raised-letter feel of label tape and the tool icon tile.
 - **Floating control** (`0 1px 3px rgb(0 0 0 / 0.18)`): small icon buttons over thumbnails.
 - **Paper page** (`0 2px 12px rgb(0 0 0 / 0.25)`): rendered PDF pages in the viewer.
 - **Dialog** (`0 24px 64px -20px rgb(0 0 0 / 0.5)`): the signature dialog.
@@ -251,7 +261,7 @@ Plain, confident, office-grade.
 - **Disabled:** 45% opacity.
 
 ### Label Tape (signature)
-Every format, file badge and tool label is a tape: filled with its category colour, white 700 uppercase at 0.72rem with 0.09em tracking, 24px minimum height, 2px corners, embossed with the inset bevel. Data Yellow switches the text to Ink. In the ledger the target ("to") chips become outline tapes: transparent fill, Ink text, a 1px inset ring in the category colour.
+Every format, file badge and tool label is a tape: a flat fill in its category colour, white 700 uppercase at 0.72rem with 0.09em tracking, 24px minimum height, 2px corners, no shadow or bevel. Data Yellow switches the text to Ink. In the ledger the target ("to") chips become outline tapes: transparent fill, Ink text, a 1px inset ring in the category colour.
 
 ### Index Tabs
 Tab Pressboard fill, Slate 600 text, 1px Rule border with no bottom edge, top corners rounded. The active tab turns Folder Sheet, Ink, gains 3px extra top padding and covers the sheet's top rule so tab and sheet read as one piece.
@@ -259,7 +269,7 @@ Tab Pressboard fill, Slate 600 text, 1px Rule border with no bottom edge, top co
 ### Cards / Containers
 - **Folder sheet:** Folder Sheet, 1px Rule, 3px, Folder lift.
 - **Card (queue, tool panel):** Folder Sheet, 1px Rule, 3px, no shadow; header bars and action bars split by 1px rules.
-- **Tool card:** 42px icon tile plus title and Slate description, 16px padding; hover turns the border cobalt and the fill Sheet Recess.
+- **Tool row (PDF tools list):** a ruled list, not a card grid. Each row has a 1px Rule top border, 14px 4px padding, a flat 34px Document Navy icon tile (2px corners, white 18px stroke icon), a 700 title and a Slate description. On hover the title turns cobalt and is underlined. The list closes with a 1px bottom rule.
 - **Thumbnail card:** Sheet Recess, 8px padding; selected state is a cobalt 1px border plus 1px ring and a cobalt check square.
 
 ### Inputs / Fields
@@ -267,6 +277,9 @@ Tab Pressboard fill, Slate 600 text, 1px Rule border with no bottom edge, top co
 - **Focus:** the global 2px cobalt outline.
 - **Native controls:** range and checkbox take cobalt via accent-color.
 - **Segmented control:** Sheet Recess track with 3px padding; checked option is Folder Sheet with a 1px Rule Strong ring.
+
+### Mark
+An ink square with a cobalt circle rising off its top-right corner, set beside the 800 wordmark. The square switches to Paper Ink (#e9ecf1) on dark surfaces. The circle stays cobalt.
 
 ### Drop Tray
 Sheet Recess, 1.5px dashed Rule Strong, centred column with the big primary button and a Slate hint; a compact row variant once files are queued.
@@ -279,7 +292,8 @@ Grid of tape badge, name with size and status line, a 3px progress bar (cobalt w
 ### Do:
 - **Do** file every format under a tape in its category colour, set through `data-cat`.
 - **Do** keep everything that is not a category or an action in the grey scale.
-- **Do** separate list items with 1px Rule top borders inside the sheet.
+- **Do** separate list items with 1px Rule top borders inside the sheet, including tool lists.
+- **Do** keep tapes and icon tiles as flat fills.
 - **Do** use 3px corners on surfaces and controls, 2px on tapes.
 - **Do** keep the same token roles in dark mode, swapping only the neutral and status values.
 

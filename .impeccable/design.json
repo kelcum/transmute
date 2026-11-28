@@ -1,0 +1,727 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-28T23:44:22.532Z",
+  "title": "Design System: Transmute",
+  "extensions": {
+    "colorMeta": {
+      "signal-cobalt": {
+        "role": "primary",
+        "displayName": "Transmute Cobalt",
+        "canonical": "#2457f5",
+        "tonalRamp": [
+          "#0e1a3e",
+          "#132a72",
+          "#1237aa",
+          "#0d42e8",
+          "#3f6aee",
+          "#7995ec",
+          "#b8c5ef",
+          "#ebeff9"
+        ]
+      },
+      "signal-cobalt-press": {
+        "role": "primary",
+        "displayName": "Cobalt Press",
+        "canonical": "#1a46d6",
+        "tonalRamp": [
+          "#121b3b",
+          "#1a2d6b",
+          "#1d3ca0",
+          "#1c48d9",
+          "#4b6ee2",
+          "#8198e4",
+          "#bcc7ec",
+          "#eceff8"
+        ]
+      },
+      "on-signal": {
+        "role": "neutral",
+        "displayName": "On Signal White",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#262626",
+          "#424242",
+          "#5e5e5e",
+          "#7a7a7a",
+          "#969696",
+          "#b3b3b3",
+          "#d4d4d4",
+          "#f2f2f2"
+        ]
+      },
+      "steel-ground": {
+        "role": "neutral",
+        "displayName": "Steel Ground",
+        "canonical": "#eceef1",
+        "tonalRamp": [
+          "#22252a",
+          "#3a414a",
+          "#525c6b",
+          "#68778d",
+          "#8894a5",
+          "#a9b1bc",
+          "#cfd3d8",
+          "#f1f2f3"
+        ]
+      },
+      "folder-sheet": {
+        "role": "neutral",
+        "displayName": "Folder Sheet",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#262626",
+          "#424242",
+          "#5e5e5e",
+          "#7a7a7a",
+          "#969696",
+          "#b3b3b3",
+          "#d4d4d4",
+          "#f2f2f2"
+        ]
+      },
+      "sheet-recess": {
+        "role": "neutral",
+        "displayName": "Sheet Recess",
+        "canonical": "#f4f5f7",
+        "tonalRamp": [
+          "#22252a",
+          "#3a404b",
+          "#515a6c",
+          "#67748d",
+          "#8791a6",
+          "#a9afbc",
+          "#cfd2d8",
+          "#f1f2f3"
+        ]
+      },
+      "tab-pressboard": {
+        "role": "neutral",
+        "displayName": "Tab Pressboard",
+        "canonical": "#e1e4e9",
+        "tonalRamp": [
+          "#22252a",
+          "#3a404a",
+          "#525b6b",
+          "#68768d",
+          "#8893a5",
+          "#a9b0bc",
+          "#cfd2d8",
+          "#f1f2f3"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Rule",
+        "canonical": "#d5d9df",
+        "tonalRamp": [
+          "#23262a",
+          "#3b4149",
+          "#535c6a",
+          "#6a778b",
+          "#8994a3",
+          "#aab1bb",
+          "#d0d3d8",
+          "#f1f2f3"
+        ]
+      },
+      "rule-strong": {
+        "role": "neutral",
+        "displayName": "Rule Strong",
+        "canonical": "#a9b0bb",
+        "tonalRamp": [
+          "#232629",
+          "#3c4148",
+          "#555c68",
+          "#6c7788",
+          "#8b94a2",
+          "#abb1ba",
+          "#d0d3d7",
+          "#f1f2f3"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#15171c",
+        "tonalRamp": [
+          "#23252a",
+          "#3b3f4a",
+          "#52596a",
+          "#69738c",
+          "#8991a4",
+          "#aaafbb",
+          "#cfd2d8",
+          "#f1f2f3"
+        ]
+      },
+      "slate": {
+        "role": "neutral",
+        "displayName": "Slate",
+        "canonical": "#555b66",
+        "tonalRamp": [
+          "#242629",
+          "#3e4147",
+          "#575c66",
+          "#6f7785",
+          "#8e949f",
+          "#adb1b8",
+          "#d1d3d6",
+          "#f2f2f3"
+        ]
+      },
+      "danger": {
+        "role": "status",
+        "displayName": "Danger",
+        "canonical": "#c0281b",
+        "tonalRamp": [
+          "#3a1613",
+          "#69211b",
+          "#9d2920",
+          "#d52e20",
+          "#df594e",
+          "#e28b83",
+          "#ebc0bd",
+          "#f8eded"
+        ]
+      },
+      "ok": {
+        "role": "status",
+        "displayName": "OK",
+        "canonical": "#1d7f47",
+        "tonalRamp": [
+          "#163724",
+          "#22633e",
+          "#2a9357",
+          "#2fc670",
+          "#5ad38e",
+          "#8bdaad",
+          "#c1e7d1",
+          "#edf7f2"
+        ]
+      },
+      "cat-image-violet": {
+        "role": "category",
+        "displayName": "Image Violet",
+        "canonical": "#6b3fd4",
+        "tonalRamp": [
+          "#1f1637",
+          "#352163",
+          "#492a93",
+          "#5b2ec7",
+          "#7e5ad3",
+          "#a28bda",
+          "#ccc0e7",
+          "#f0edf7"
+        ]
+      },
+      "cat-video-red": {
+        "role": "category",
+        "displayName": "Video Red",
+        "canonical": "#cf3a2b",
+        "tonalRamp": [
+          "#371815",
+          "#642620",
+          "#953228",
+          "#c93a2c",
+          "#d56357",
+          "#dc9189",
+          "#e8c3c0",
+          "#f7eeed"
+        ]
+      },
+      "cat-audio-orange": {
+        "role": "category",
+        "displayName": "Audio Orange",
+        "canonical": "#bf560b",
+        "tonalRamp": [
+          "#3e220f",
+          "#713b14",
+          "#a95214",
+          "#e6690f",
+          "#ec8841",
+          "#eaa97b",
+          "#efcfb8",
+          "#f9f1eb"
+        ]
+      },
+      "cat-document-navy": {
+        "role": "category",
+        "displayName": "Document Navy",
+        "canonical": "#1f49c7",
+        "tonalRamp": [
+          "#131d39",
+          "#1c2f68",
+          "#21409b",
+          "#234fd2",
+          "#5073dd",
+          "#859ce0",
+          "#bdc9ea",
+          "#edeff8"
+        ]
+      },
+      "cat-spreadsheet-green": {
+        "role": "category",
+        "displayName": "Spreadsheet Green",
+        "canonical": "#1d7f47",
+        "tonalRamp": [
+          "#163724",
+          "#22633e",
+          "#2a9357",
+          "#2fc670",
+          "#5ad38e",
+          "#8bdaad",
+          "#c1e7d1",
+          "#edf7f2"
+        ]
+      },
+      "cat-data-yellow": {
+        "role": "category",
+        "displayName": "Data Yellow",
+        "canonical": "#e2ae00",
+        "tonalRamp": [
+          "#40340c",
+          "#765e0e",
+          "#b28b0b",
+          "#f3bb02",
+          "#f7ca36",
+          "#f1d474",
+          "#f2e4b5",
+          "#faf6eb"
+        ]
+      },
+      "cat-archive-graphite": {
+        "role": "category",
+        "displayName": "Archive Graphite",
+        "canonical": "#4a5060",
+        "tonalRamp": [
+          "#23252a",
+          "#3c3f49",
+          "#545969",
+          "#6b738a",
+          "#8a91a3",
+          "#aaafbb",
+          "#d0d2d8",
+          "#f1f2f3"
+        ]
+      },
+      "cat-none": {
+        "role": "category",
+        "displayName": "Unfiled Grey",
+        "canonical": "#6b7280",
+        "tonalRamp": [
+          "#242529",
+          "#3e4147",
+          "#575c66",
+          "#707785",
+          "#8e949f",
+          "#adb1b8",
+          "#d1d3d6",
+          "#f2f2f3"
+        ]
+      },
+      "dark-ground": {
+        "role": "neutral",
+        "displayName": "Charcoal Cabinet",
+        "canonical": "#111317",
+        "tonalRamp": [
+          "#22252a",
+          "#3b404a",
+          "#525a6b",
+          "#68748c",
+          "#8892a5",
+          "#a9afbc",
+          "#cfd2d8",
+          "#f1f2f3"
+        ]
+      },
+      "dark-sheet": {
+        "role": "neutral",
+        "displayName": "Charcoal Sheet",
+        "canonical": "#1a1d23",
+        "tonalRamp": [
+          "#22252a",
+          "#3b404a",
+          "#525a6b",
+          "#69748c",
+          "#8892a5",
+          "#a9afbc",
+          "#cfd2d8",
+          "#f1f2f3"
+        ]
+      },
+      "dark-sheet-recess": {
+        "role": "neutral",
+        "displayName": "Charcoal Recess",
+        "canonical": "#20242b",
+        "tonalRamp": [
+          "#22252a",
+          "#3b404a",
+          "#525b6b",
+          "#69768c",
+          "#8893a5",
+          "#a9b0bc",
+          "#cfd2d8",
+          "#f1f2f3"
+        ]
+      },
+      "dark-tab": {
+        "role": "neutral",
+        "displayName": "Charcoal Tab",
+        "canonical": "#15181d",
+        "tonalRamp": [
+          "#22252a",
+          "#3a404b",
+          "#515b6c",
+          "#67768e",
+          "#8793a6",
+          "#a8b0bd",
+          "#cfd2d9",
+          "#f1f2f3"
+        ]
+      },
+      "dark-rule": {
+        "role": "neutral",
+        "displayName": "Charcoal Rule",
+        "canonical": "#2d323b",
+        "tonalRamp": [
+          "#23252a",
+          "#3b4049",
+          "#535b6a",
+          "#6a768b",
+          "#8a93a3",
+          "#aab0bb",
+          "#d0d2d8",
+          "#f1f2f3"
+        ]
+      },
+      "dark-rule-strong": {
+        "role": "neutral",
+        "displayName": "Charcoal Rule Strong",
+        "canonical": "#4b5361",
+        "tonalRamp": [
+          "#23252a",
+          "#3c4049",
+          "#545b69",
+          "#6b768a",
+          "#8a93a3",
+          "#aab0bb",
+          "#d0d3d8",
+          "#f1f2f3"
+        ]
+      },
+      "dark-ink": {
+        "role": "neutral",
+        "displayName": "Paper Ink",
+        "canonical": "#e9ecf1",
+        "tonalRamp": [
+          "#20252c",
+          "#373f4e",
+          "#4c5a71",
+          "#607495",
+          "#8191ac",
+          "#a5afc0",
+          "#cdd2da",
+          "#f1f2f4"
+        ]
+      },
+      "dark-slate": {
+        "role": "neutral",
+        "displayName": "Light Slate",
+        "canonical": "#9ba3b0",
+        "tonalRamp": [
+          "#232629",
+          "#3c4148",
+          "#555c68",
+          "#6c7789",
+          "#8b94a2",
+          "#abb1ba",
+          "#d0d3d7",
+          "#f1f2f3"
+        ]
+      },
+      "dark-signal": {
+        "role": "primary",
+        "displayName": "Lifted Cobalt",
+        "canonical": "#2f5cf0",
+        "tonalRamp": [
+          "#101a3d",
+          "#152a6f",
+          "#1638a6",
+          "#1243e2",
+          "#436aea",
+          "#7c96e9",
+          "#b9c6ee",
+          "#eceff9"
+        ]
+      },
+      "dark-signal-press": {
+        "role": "primary",
+        "displayName": "Lifted Cobalt Press",
+        "canonical": "#244ad6",
+        "tonalRamp": [
+          "#141c39",
+          "#1d2d67",
+          "#233c9a",
+          "#2549d0",
+          "#526fdb",
+          "#8699df",
+          "#bec7e9",
+          "#edeff8"
+        ]
+      },
+      "dark-danger": {
+        "role": "status",
+        "displayName": "Dark Danger",
+        "canonical": "#ff8579",
+        "tonalRamp": [
+          "#40110c",
+          "#76180e",
+          "#b21a0b",
+          "#f31802",
+          "#f74836",
+          "#f17f74",
+          "#f2bbb5",
+          "#faeceb"
+        ]
+      },
+      "dark-ok": {
+        "role": "status",
+        "displayName": "Dark OK",
+        "canonical": "#63cf8e",
+        "tonalRamp": [
+          "#183423",
+          "#275e3d",
+          "#328a55",
+          "#3bba6d",
+          "#64c98c",
+          "#91d4ac",
+          "#c4e4d0",
+          "#eef6f1"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "One hero headline per view; 1.9 to 2.8rem clamp on tool sub-views."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section heads inside the folder sheet."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Ledger category names, tool card titles, tool panel heads."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text with tabular figures; lede in Slate at 1.06rem, max 62ch."
+      },
+      "ui": {
+        "displayName": "UI",
+        "purpose": "Buttons, tabs, nav links, file names."
+      },
+      "label-tape": {
+        "displayName": "Label Tape",
+        "purpose": "Uppercase tracked text on category tapes, FROM/TO labels and fieldset legends."
+      }
+    },
+    "shadows": [
+      {
+        "name": "folder-lift",
+        "value": "0 1px 0 rgb(21 23 28 / 0.04), 0 18px 40px -28px rgb(21 23 28 / 0.45)",
+        "purpose": "Only under the folder sheet (light)."
+      },
+      {
+        "name": "folder-lift-dark",
+        "value": "0 1px 0 rgb(0 0 0 / 0.4), 0 18px 40px -26px rgb(0 0 0 / 0.9)",
+        "purpose": "Folder sheet in dark mode."
+      },
+      {
+        "name": "floating-control",
+        "value": "0 1px 3px rgb(0 0 0 / 0.18)",
+        "purpose": "Icon buttons floating over thumbnails."
+      },
+      {
+        "name": "paper-page",
+        "value": "0 2px 12px rgb(0 0 0 / 0.25)",
+        "purpose": "Rendered PDF pages in the viewer."
+      },
+      {
+        "name": "dialog",
+        "value": "0 24px 64px -20px rgb(0 0 0 / 0.5)",
+        "purpose": "Signature dialog."
+      }
+    ],
+    "motion": [
+      {
+        "name": "control-color",
+        "value": "120ms ease-out",
+        "purpose": "Button background and border changes."
+      },
+      {
+        "name": "press",
+        "value": "transform 80ms ease-out, translateY(1px)",
+        "purpose": "Button press-down on active."
+      },
+      {
+        "name": "hover-nudge",
+        "value": "150ms ease-out, translateX(3px)",
+        "purpose": "Promo row arrow on hover."
+      },
+      {
+        "name": "progress",
+        "value": "width 200ms linear",
+        "purpose": "Queue progress bar fill."
+      },
+      {
+        "name": "reveal",
+        "value": "opacity 150ms",
+        "purpose": "Thumbnail action buttons on hover or focus; always visible on hover:none devices."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "mobile",
+        "value": "760px"
+      },
+      {
+        "name": "sheet-fixed",
+        "value": "1104px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Cobalt action: Choose files, Convert all, Download.",
+      "html": "<button class=\"ds-btn-primary\">Choose files</button>",
+      "css": ".ds-btn-primary{font-family:Archivo,ui-sans-serif,system-ui,sans-serif;font-weight:600;font-size:0.93rem;line-height:1.2;border-radius:3px;border:1px solid transparent;padding:9px 16px;cursor:pointer;background:#2457f5;color:#fff;transition:background-color 120ms ease-out,transform 80ms ease-out}.ds-btn-primary:hover{background:#1a46d6}.ds-btn-primary:focus-visible{outline:2px solid var(--signal, #2457f5);outline-offset:2px}.ds-btn-primary:active{transform:translateY(1px)}"
+    },
+    {
+      "name": "Ghost Button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Secondary actions on the sheet: Clear, Settings, Add more.",
+      "html": "<button class=\"ds-btn-ghost\">Clear</button>",
+      "css": ".ds-btn-ghost{font-family:Archivo,ui-sans-serif,system-ui,sans-serif;font-weight:600;font-size:0.93rem;line-height:1.2;border-radius:3px;padding:9px 16px;cursor:pointer;background:#fff;color:#15171c;border:1px solid #d5d9df;transition:background-color 120ms ease-out,border-color 120ms ease-out}.ds-btn-ghost:hover{background:#f4f5f7;border-color:#a9b0bb}.ds-btn-ghost:focus-visible{outline:2px solid var(--signal, #2457f5);outline-offset:2px}.ds-btn-ghost:active{transform:translateY(1px)}"
+    },
+    {
+      "name": "Label Tape",
+      "kind": "chip",
+      "refersTo": "label-tape",
+      "description": "Signature: every format and file badge filed under its category colour; outline variant for target formats.",
+      "html": "<span class=\"ds-tape\" style=\"--cat:#cf3a2b\">MOV</span> <span class=\"ds-tape\" style=\"--cat:#6b3fd4\">HEIC</span> <span class=\"ds-tape ds-tape-data\">JSON</span> <span class=\"ds-tape ds-tape-out\" style=\"--cat:#cf3a2b\">MP4</span>",
+      "css": ".ds-tape{display:inline-grid;place-items:center;min-height:24px;padding:4px 8px 3px;border-radius:2px;font-family:Archivo,ui-sans-serif,system-ui,sans-serif;font-weight:700;font-size:0.72rem;line-height:1;letter-spacing:0.09em;text-transform:uppercase;color:#fff;background:var(--cat,#6b7280)}.ds-tape-data{background:#e2ae00;color:#15171c}.ds-tape-out{background:transparent;color:#15171c;box-shadow:inset 0 0 0 1px var(--cat,#6b7280)}"
+    },
+    {
+      "name": "Index Tabs",
+      "kind": "nav",
+      "refersTo": "index-tab",
+      "description": "Four tool tabs on the folder sheet's top edge; the active one joins the sheet.",
+      "html": "<nav class=\"ds-tabs\"><a href=\"#\" aria-current=\"page\">Converter</a><a href=\"#\">PDF tools</a><a href=\"#\">Screenshots</a><a href=\"#\">Split files</a></nav><div class=\"ds-tabs-sheet\"></div>",
+      "css": ".ds-tabs{display:flex;align-items:flex-end;gap:4px;padding-inline:14px;position:relative;z-index:1;font-family:Archivo,ui-sans-serif,system-ui,sans-serif;}.ds-tabs a{position:relative;top:1px;padding:9px 16px;border:1px solid #d5d9df;border-bottom:0;border-radius:3px 3px 0 0;background:#e1e4e9;color:#555b66;text-decoration:none;font-weight:600;font-size:0.92rem}.ds-tabs a:hover{color:#15171c}.ds-tabs a:focus-visible{outline:2px solid var(--signal, #2457f5);outline-offset:2px}.ds-tabs a[aria-current=page]{background:#fff;color:#15171c;padding-top:12px}.ds-tabs a[aria-current=page]::after{content:\"\";position:absolute;left:0;right:0;bottom:-1px;height:2px;background:#fff}.ds-tabs-sheet{height:48px;background:#fff;border:1px solid #d5d9df;border-radius:3px;box-shadow:0 1px 0 rgb(21 23 28 / 0.04),0 18px 40px -28px rgb(21 23 28 / 0.45)}"
+    },
+    {
+      "name": "Drop Tray",
+      "kind": "card",
+      "refersTo": "tray",
+      "description": "Recessed dashed tray holding the big primary button.",
+      "html": "<div class=\"ds-drop\"><button class=\"ds-drop-btn\">Choose files</button><p>or drop them anywhere on this page</p></div>",
+      "css": ".ds-drop{display:flex;flex-direction:column;align-items:center;gap:12px;padding:32px 20px;background:#f4f5f7;border:1.5px dashed #a9b0bb;border-radius:3px;font-family:Archivo,ui-sans-serif,system-ui,sans-serif;}.ds-drop p{margin:0;color:#555b66;font-size:0.92rem}.ds-drop-btn{font:inherit;font-weight:600;font-size:1.05rem;padding:14px 28px;border:0;border-radius:3px;background:#2457f5;color:#fff;cursor:pointer}.ds-drop-btn:hover{background:#1a46d6}.ds-drop-btn:focus-visible{outline:2px solid var(--signal, #2457f5);outline-offset:2px}"
+    },
+    {
+      "name": "Tool Row",
+      "kind": "nav",
+      "refersTo": "tool-row",
+      "description": "Ruled list of PDF tools: flat navy icon tile, title, slate description.",
+      "html": "<div class=\"ds-tools\"><a class=\"ds-tool-row\" href=\"#\"><span class=\"ds-tool-ico\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01\"/></svg></span><h3>Merge</h3><p>Combine PDFs into one file.</p></a><a class=\"ds-tool-row\" href=\"#\"><span class=\"ds-tool-ico\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 3v18M18 3v18M6 12h12\"/></svg></span><h3>Split</h3><p>Pull pages or ranges out.</p></a></div>",
+      "css": ".ds-tools{border-bottom:1px solid #d5d9df;font-family:Archivo,ui-sans-serif,system-ui,sans-serif;}.ds-tool-row{display:grid;grid-template-columns:34px minmax(0,1fr);column-gap:14px;align-items:center;padding:14px 4px;border-top:1px solid #d5d9df;color:#15171c;text-decoration:none}.ds-tool-row h3{margin:0;font-size:1rem;font-weight:700}.ds-tool-row p{grid-column:2;margin:0;color:#555b66;font-size:0.9rem}.ds-tool-row:hover h3{text-decoration:underline;color:#2457f5}.ds-tool-row:focus-visible{outline:2px solid var(--signal, #2457f5);outline-offset:2px}.ds-tool-ico{grid-row:span 2;width:34px;height:34px;border-radius:2px;display:grid;place-items:center;color:#fff;background:#1f49c7}.ds-tool-ico svg{width:18px;height:18px}"
+    },
+    {
+      "name": "Select",
+      "kind": "input",
+      "refersTo": "input-select",
+      "description": "Output format picker and settings selects.",
+      "html": "<select class=\"ds-select\"><option>MP4</option><option>WEBM</option></select>",
+      "css": ".ds-select{font-family:Archivo,ui-sans-serif,system-ui,sans-serif;font-size:0.92rem;color:#15171c;background:#fff;border:1px solid #a9b0bb;border-radius:3px;padding:7px 10px}.ds-select:focus-visible{outline:2px solid var(--signal, #2457f5);outline-offset:2px}"
+    },
+    {
+      "name": "Segmented Control",
+      "kind": "custom",
+      "refersTo": "segmented",
+      "description": "Mode switch inside tool panels.",
+      "html": "<div class=\"ds-seg\" role=\"radiogroup\"><button role=\"radio\" aria-checked=\"true\">Evenly spaced</button><button role=\"radio\" aria-checked=\"false\">Every N seconds</button></div>",
+      "css": ".ds-seg{display:inline-flex;padding:3px;gap:2px;border-radius:3px;background:#f4f5f7;border:1px solid #d5d9df;font-family:Archivo,ui-sans-serif,system-ui,sans-serif;}.ds-seg button{font:inherit;font-size:0.88rem;font-weight:600;border:none;background:none;color:#555b66;padding:6px 12px;border-radius:2px;cursor:pointer}.ds-seg button:hover{color:#15171c}.ds-seg button:focus-visible{outline:2px solid var(--signal, #2457f5);outline-offset:2px}.ds-seg button[aria-checked=true]{background:#fff;color:#15171c;box-shadow:0 0 0 1px #a9b0bb}"
+    },
+    {
+      "name": "Queue Row",
+      "kind": "custom",
+      "refersTo": "card",
+      "description": "A filed item: category tape, name and status, progress bar, output select.",
+      "html": "<div class=\"ds-row\"><span class=\"ds-row-tape\">MOV</span><div><div class=\"ds-row-name\">holiday.mov</div><div class=\"ds-row-sub\">48.2 MB, converting</div><div class=\"ds-row-bar\"><i></i></div></div><select class=\"ds-row-sel\"><option>MP4</option></select></div>",
+      "css": ".ds-row{display:grid;grid-template-columns:64px minmax(0,1fr) 150px;align-items:center;gap:14px;padding:12px 16px;border:1px solid #d5d9df;border-radius:3px;background:#fff;font-family:Archivo,ui-sans-serif,system-ui,sans-serif;font-variant-numeric:tabular-nums;color:#15171c}.ds-row-tape{display:inline-grid;place-items:center;height:28px;min-width:56px;padding:4px 8px 3px;border-radius:2px;font-weight:700;font-size:0.72rem;letter-spacing:0.09em;color:#fff;background:#cf3a2b}.ds-row-name{font-weight:600}.ds-row-sub{font-size:0.84rem;color:#555b66}.ds-row-bar{height:3px;background:#f4f5f7;margin-top:6px}.ds-row-bar i{display:block;height:100%;width:45%;background:#2457f5;transition:width 200ms linear}.ds-row-sel{font:inherit;font-size:0.92rem;border:1px solid #a9b0bb;border-radius:3px;padding:7px 10px;background:#fff;color:#15171c}.ds-row-sel:focus-visible{outline:2px solid var(--signal, #2457f5);outline-offset:2px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Colour-Coded Filing Cabinet",
+    "overview": "Transmute is one white folder sheet lying on a steel-grey cabinet. Index tabs on its top edge name the four tools; the active tab is joined to the sheet with no seam. Inside, every file and every format is filed under a label-maker tape in its category colour, so a MOV row reads as a red VIDEO tape and the ledger of conversions reads as rows of coloured tape. Colour is the wayfinding cue, standing in for icons and words; everything that is not a category or an action stays in a strict grey scale.\n\nDensity is that of an office tool: 1px rules dividing lists, tight 3px corners, a single family (Archivo) carrying both the heavy 800 display and the quiet 400 to 600 interface, with tabular figures everywhere because counts and sizes are the proof. Depth is almost absent: one soft offset shadow under the folder sheet and nothing else lifts. Dark mode is the same cabinet in charcoal, never a different world.\n\nThe system rejects the gradient-headline, glowing-button, three-icon-card template the page carried before.",
+    "keyCharacteristics": [
+      "One folder sheet per view, with index tabs joined to its top edge.",
+      "Label-maker tapes in flat category colours: tracked uppercase, 2px corners, no bevel or shadow.",
+      "The mark: an ink square with a cobalt circle rising off its top-right corner.",
+      "Cobalt only for primary action, focus, selection and the mark.",
+      "Lists divided by 1px rules instead of boxed cards.",
+      "Archivo 800 display, tabular numerals throughout."
+    ],
+    "rules": [
+      {
+        "name": "The Filed-Under Rule",
+        "body": "Category colour belongs only to category: tapes, the ledger square beside a category name, outline \"to\" chips. It never decorates layout, headings or buttons.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Signal Rule",
+        "body": "Cobalt is the only accent for action and state. Status uses Danger and OK as text colour, never as fills on large surfaces.",
+        "section": "colors"
+      },
+      {
+        "name": "The Flat Pressboard Rule",
+        "body": "Category colours are flat fills. No gradients on any colour, anywhere.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two-Register Rule",
+        "body": "Weight 800 is reserved for display and section headlines and the wordmark; everything else lives between 400 and 700.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tabular Rule",
+        "body": "Numbers line up: tabular figures stay on globally.",
+        "section": "typography"
+      },
+      {
+        "name": "The One Folder Rule",
+        "body": "Only the folder sheet casts a layout shadow. Cards, tabs and rows inside it are flat and separated by rules.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do file every format under a tape in its category colour, set through `data-cat`.",
+      "Do keep everything that is not a category or an action in the grey scale.",
+      "Do separate list items with 1px Rule top borders inside the sheet, including tool lists.",
+      "Do keep tapes and icon tiles as flat fills.",
+      "Do use 3px corners on surfaces and controls, 2px on tapes.",
+      "Do keep the same token roles in dark mode, swapping only the neutral and status values."
+    ],
+    "donts": [
+      "Don't use gradients, glowing buttons or gradient headline text.",
+      "Don't add shadows to cards, rows or tabs inside the folder sheet.",
+      "Don't use a category colour for anything that is not that category.",
+      "Don't use cobalt decoratively; it marks action, focus and selection only.",
+      "Don't round anything into pills or circles."
+    ]
+  }
+}

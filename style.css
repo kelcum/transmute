@@ -199,9 +199,6 @@ select, input[type="number"] {
 .queue-actions { display: flex; justify-content: flex-end; gap: 10px; padding: 14px 16px; border-top: 1px solid var(--rule); }
 .queue-actions #convertAll { min-width: 140px; }
 
-.facts { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 28px; margin: 34px 0 0; padding: 0; font-size: 0.93rem; color: var(--ink-2); }
-.facts li { padding: 12px 0; border-top: 1px solid var(--rule); }
-.facts b { color: var(--ink); font-weight: 650; }
 
 .more, .formats, .notes { margin-top: clamp(40px, 6vh, 64px); }
 .more h2, .formats h2, .notes h2 { margin: 0 0 14px; font-size: clamp(1.35rem, 2.4vw, 1.7rem); font-weight: 800; letter-spacing: -0.025em; line-height: 1.1; }
@@ -351,8 +348,7 @@ select, input[type="number"] {
   .folder { padding: 20px 16px 24px; }
   .hero h1 { font-size: clamp(2rem, 9.5vw, 2.6rem); }
   .lede { font-size: 1rem; }
-  .facts { grid-template-columns: 1fr; margin-top: 24px; }
-  .tool-root { padding: 14px; }
+    .tool-root { padding: 14px; }
   .tool-actions.sticky { margin: 0 -14px -14px; padding: 12px 14px; }
   .card-grid { grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); }
   .row { grid-template-columns: 60px minmax(0, 1fr) auto; row-gap: 10px; }

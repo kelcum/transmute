@@ -29,6 +29,12 @@
         "value": "great vibes",
         "createdAt": "2026-11-28T23:41:52.816Z",
         "reason": "Claude: handwriting faces offered for typed signatures in the PDF sign tool (js/pdf/sign.js), part of the product, not page chrome"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "consolas",
+        "createdAt": "2026-11-28T23:43:46.465Z",
+        "reason": "Claude: monospace stack for code blocks inside converted document output, not the page UI"
       }
     ]
   }
