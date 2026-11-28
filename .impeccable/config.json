@@ -1,0 +1,35 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "repeating-stripes-gradient",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-11-28T19:29:40.472Z",
+        "reason": "Claude: transparency checkerboard behind uploaded signature previews in the PDF sign tool"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "caveat",
+        "createdAt": "2026-11-28T23:41:52.376Z",
+        "reason": "Claude: handwriting faces offered for typed signatures in the PDF sign tool (js/pdf/sign.js), part of the product, not page chrome"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "dancing script",
+        "createdAt": "2026-11-28T23:41:52.591Z",
+        "reason": "Claude: handwriting faces offered for typed signatures in the PDF sign tool (js/pdf/sign.js), part of the product, not page chrome"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "great vibes",
+        "createdAt": "2026-11-28T23:41:52.816Z",
+        "reason": "Claude: handwriting faces offered for typed signatures in the PDF sign tool (js/pdf/sign.js), part of the product, not page chrome"
+      }
+    ]
+  }
+}

@@ -1,10 +1,12 @@
-<p align="center"><img src="logo.svg" width="88" alt="Transmute logo"></p>
+<p align="center"><img src="logo.svg" width="88" alt="Transmute"></p>
 
 <h1 align="center">Transmute</h1>
 
 <p align="center">Convert any file, right in your browser. Free, private, no uploads, no sign-up.</p>
 
-<p align="center"><b><a href="https://kelcum.github.io/transmute/">kelcum.github.io/transmute</a></b></p>
+<p align="center"><b><a href="https://xan.gripe/transmute/">xan.gripe/transmute</a></b></p>
+
+<p align="center"><img src="og.png" width="720" alt="Transmute: convert any file, right in your browser"></p>
 
 ---
 
@@ -24,7 +26,7 @@ Transmute is a file converter that runs entirely on your device. Files are never
 
 ## PDF tools
 
-At [kelcum.github.io/transmute/#pdf](https://kelcum.github.io/transmute/#pdf):
+At [xan.gripe/transmute/#pdf](https://xan.gripe/transmute/#pdf):
 
 - **Merge**: combine PDFs and images into one file, drag to set the order
 - **Split**: every page as its own PDF, custom ranges (`1-3, 5, 8-10`), or pick pages by clicking
@@ -35,11 +37,11 @@ At [kelcum.github.io/transmute/#pdf](https://kelcum.github.io/transmute/#pdf):
 
 ## Screenshots
 
-At [kelcum.github.io/transmute/#shots](https://kelcum.github.io/transmute/#shots): pull screenshots out of a video, either evenly spaced across the whole thing or one every N seconds. Download individually or as a zip. For MP4, MOV, WebM, MKV and TS this reads exact frames at exact timestamps (verified against a test video, frame by frame); other formats fall back to FFmpeg.wasm.
+At [xan.gripe/transmute/#shots](https://xan.gripe/transmute/#shots): pull screenshots out of a video, either evenly spaced across the whole thing or one every N seconds. Download individually or as a zip. For MP4, MOV, WebM, MKV and TS this reads exact frames at exact timestamps (verified against a test video, frame by frame); other formats fall back to FFmpeg.wasm.
 
 ## Split & Join
 
-At [kelcum.github.io/transmute/#split](https://kelcum.github.io/transmute/#split): break any file — video, zip, anything — into numbered parts (`file.ext.001`, `.002`, ...) sized for email, an upload limit or a USB drive, then join them back together, on this site or with `cat file.ext.* > file.ext` / `copy /b` on the other end. Splitting a multi-gigabyte file is instant: each part is a lazy byte-range view, not a copy, so nothing gets read into memory until you actually download it.
+At [xan.gripe/transmute/#split](https://xan.gripe/transmute/#split): break any file — video, zip, anything — into numbered parts (`file.ext.001`, `.002`, ...) sized for email, an upload limit or a USB drive, then join them back together, on this site or with `cat file.ext.* > file.ext` / `copy /b` on the other end. Splitting a multi-gigabyte file is instant: each part is a lazy byte-range view, not a copy, so nothing gets read into memory until you actually download it.
 
 ## How it works
 
@@ -68,3 +70,7 @@ python serve.py
 ```
 
 Then open http://localhost:8750. A local server is needed because the app uses ES modules; any static server works.
+
+---
+
+<p align="center">A free tool by <a href="https://xan.gripe/k3/">k3</a> · also try <a href="https://xan.gripe/bg-remover/">Peel</a>, a background remover that runs on your device</p>

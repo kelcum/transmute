@@ -4,12 +4,24 @@
 <meta charset="utf-8">
 <script>(()=>{const s=e=>{e.preventDefault();e.stopImmediatePropagation()};addEventListener("contextmenu",s,true);addEventListener("keydown",e=>{const c=e.code,m=e.ctrlKey||e.metaKey;if(e.key==="F12"||c==="F12"||(m&&e.shiftKey&&["KeyI","KeyJ","KeyC","KeyK"].includes(c))||(e.metaKey&&e.altKey&&["KeyI","KeyJ","KeyC","KeyU"].includes(c))||(m&&c==="KeyU"))s(e)},true);setInterval(()=>{const t=performance.now();debugger;if(performance.now()-t>200){document.documentElement.innerHTML="";location.replace("about:blank")}},1000)})()</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Transmute — free file converter</title>
+<title>Transmute · free file converter that runs in your browser</title>
 <meta name="description" content="Convert images, video, audio, documents, spreadsheets, data and archives, and merge, split, compress, sign and fill PDFs, right in your browser. Free, private, no uploads, no sign-up.">
-<meta name="theme-color" content="#0d0b14">
-<meta property="og:title" content="Transmute — free file converter">
+<meta name="theme-color" content="#ECEEF1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://xan.gripe/transmute/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Transmute">
+<meta property="og:url" content="https://xan.gripe/transmute/">
+<meta property="og:title" content="Transmute · free file converter">
 <meta property="og:description" content="Convert any file right in your browser. Free, private, no uploads, no sign-up.">
+<meta property="og:image" content="https://xan.gripe/transmute/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 <script type="importmap">
 { "imports": { "mediabunny": "https://cdn.jsdelivr.net/npm/mediabunny@1.59.0/dist/bundles/mediabunny.min.mjs" } }
@@ -17,37 +29,35 @@
 </head>
 <body>
 <header class="top">
-  <a class="brand" href="#">
-    <img src="logo.svg" alt="" width="34" height="34">
+  <a class="brand" href="#" aria-label="Transmute, converter">
+    <svg class="mark" viewBox="0 0 64 64" width="32" height="32" aria-hidden="true"><path d="M5 25h26v26H5z" fill="currentColor"/><circle cx="44" cy="20" r="15" fill="var(--signal)"/></svg>
     <span>Transmute</span>
   </a>
-  <nav class="tabs" aria-label="Sections">
-    <a href="#" data-view="convert">Converter</a>
-    <a href="#pdf" data-view="pdf">PDF tools</a>
-    <a href="#shots" data-view="shots">Screenshots</a>
-    <a href="#split" data-view="split">Split files</a>
+  <nav class="links" aria-label="Elsewhere">
+    <a href="https://xan.gripe/bg-remover/">Peel<span class="vh"> background remover</span></a>
+    <a href="https://github.com/kelcum/transmute" rel="noopener">GitHub<span class="vh"> source code</span></a>
   </nav>
-  <a class="gh" href="https://github.com/kelcum/transmute" target="_blank" rel="noopener">
-    <svg width="18" height="18" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
-    <span>Source</span>
-  </a>
 </header>
 
-<main>
+<nav class="tabs" aria-label="Tools">
+  <a href="#" data-view="convert">Converter</a>
+  <a href="#pdf" data-view="pdf">PDF tools</a>
+  <a href="#shots" data-view="shots">Screenshots</a>
+  <a href="#split" data-view="split">Split files</a>
+</nav>
+
+<main class="folder">
 <div id="convertView">
   <section class="hero">
-    <h1>Convert any file.<br><span class="grad">Right in your browser.</span></h1>
-    <p class="lede">Images, video, audio, documents, spreadsheets, data and archives. Nothing is uploaded, there's nothing to sign up for, and it's free with no limits.</p>
-    <p class="stats"><b id="statFormats">–</b> input formats · <b id="statPairs">–</b> conversions · <b>0</b> uploads</p>
+    <h1>Convert any file, right in your browser.</h1>
+    <p class="lede">Images, video, audio, documents, spreadsheets, data and archives. Nothing is uploaded and there's nothing to sign up for. Video encodes on your GPU, and the only limit is your device's memory.</p>
+    <p class="stats"><b id="statFormats">–</b> input formats <span aria-hidden="true">/</span> <b id="statPairs">–</b> conversions <span aria-hidden="true">/</span> <b>0</b> uploads</p>
   </section>
 
   <section id="dropzone" class="drop">
     <input type="file" id="fileInput" multiple hidden>
-    <div class="drop-icon" aria-hidden="true">
-      <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3m0 0L7.5 7.5M12 3l4.5 4.5"/><path d="M4 15v4a2 2 0 002 2h12a2 2 0 002-2v-4"/></svg>
-    </div>
     <button id="pickFiles" class="btn primary big">Choose files</button>
-    <p class="drop-hint">or drop them anywhere on the page · paste works too</p>
+    <p class="drop-hint"><span class="desk">or drop them anywhere on this page, or paste from the clipboard</span></p>
   </section>
 
   <section id="queue" class="card" hidden>
@@ -133,41 +143,25 @@
     </div>
   </section>
 
-  <section class="features">
-    <div class="feature">
-      <div class="f-ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg></div>
-      <h3>Private by design</h3>
-      <p>Your files never leave your device. There's no server to upload them to, so there's nothing to leak.</p>
-    </div>
-    <div class="feature">
-      <div class="f-ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/></svg></div>
-      <h3>Fast</h3>
-      <p>Video uses your GPU's hardware encoders. Everything else runs locally, with no upload or download wait.</p>
-    </div>
-    <div class="feature">
-      <div class="f-ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12v10H4V12M2 7h20v5H2zM12 22V7M12 7H7.5a2.5 2.5 0 010-5C11 2 12 7 12 7zM12 7h4.5a2.5 2.5 0 000-5C13 2 12 7 12 7z"/></svg></div>
-      <h3>Free, no limits</h3>
-      <p>No accounts, no watermarks, no daily caps, and no file-size limits beyond your device's memory.</p>
-    </div>
+
+  <section class="more" aria-labelledby="moreTitle">
+    <h2 id="moreTitle">More tools in this folder</h2>
+    <a class="promo" href="#pdf">
+      <span class="tape" data-cat="document">PDF</span>
+      <span><b>Merge, split, compress, sign or fill a PDF.</b> <span class="muted">Your documents stay on your device.</span></span>
+      <svg class="go" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
+    <a class="promo" href="#shots">
+      <span class="tape" data-cat="video">Frames</span>
+      <span><b>Pull screenshots out of a video.</b> <span class="muted">Evenly spaced or one every few seconds, all in one zip.</span></span>
+      <svg class="go" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
+    <a class="promo" href="#split">
+      <span class="tape" data-cat="archive">Split</span>
+      <span><b>Send a file that's too big.</b> <span class="muted">Split it into parts, then join them back together on the other end.</span></span>
+      <svg class="go" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
   </section>
-
-  <a class="promo" href="#pdf">
-    <span class="promo-ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6M9 15l2 2 4-4"/></svg></span>
-    <span><b>Need to merge, split, compress or sign a PDF?</b><br><span class="muted">Try the PDF tools. They're free and private too.</span></span>
-    <span class="promo-go" aria-hidden="true">→</span>
-  </a>
-
-  <a class="promo" href="#shots">
-    <span class="promo-ico shots" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="12" cy="12" r="3.5"/><path d="M9 5l1.5-2h3L15 5"/></svg></span>
-    <span><b>Just need a few screenshots from a video?</b><br><span class="muted">Pull evenly spaced frames or one every few seconds, and download them all at once.</span></span>
-    <span class="promo-go" aria-hidden="true">→</span>
-  </a>
-
-  <a class="promo" href="#split">
-    <span class="promo-ico split" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="8" height="10" rx="1.5"/><rect x="14" y="7" width="8" height="10" rx="1.5"/><path d="M12 5v2M12 17v2M12 10.5v3"/></svg></span>
-    <span><b>Got a file that's too big to send?</b><br><span class="muted">Split it into smaller parts, then join them back together on the other end.</span></span>
-    <span class="promo-go" aria-hidden="true">→</span>
-  </a>
 
   <section class="formats">
     <h2>What it converts</h2>
@@ -195,7 +189,7 @@
 
 <div id="pdfView" hidden>
   <section class="hero small">
-    <h1>PDF tools. <span class="grad">No uploads.</span></h1>
+    <h1>PDF tools</h1>
     <p class="lede">Merge, split, rearrange, compress, sign and fill in PDFs. Your documents never leave your device.</p>
   </section>
   <section id="pdfGrid" class="tool-grid"></section>
@@ -213,7 +207,7 @@
 
 <div id="shotsView" hidden>
   <section class="hero small">
-    <h1>Video to screenshots.<span class="grad"> No uploads.</span></h1>
+    <h1>Video to screenshots</h1>
     <p class="lede">Pull evenly spaced screenshots out of a video, or grab one every few seconds. Download them one at a time or all together as a zip.</p>
   </section>
   <section class="card tool">
@@ -223,7 +217,7 @@
 
 <div id="splitView" hidden>
   <section class="hero small">
-    <h1>Split any file.<span class="grad"> No size limit stops you.</span></h1>
+    <h1>Split any file</h1>
     <p class="lede">Break a huge file into smaller parts for email, uploads or a USB drive, and join them back together later. Works on any file type — video, zips, anything.</p>
   </section>
   <section class="card tool">
@@ -233,7 +227,8 @@
 </main>
 
 <footer class="foot">
-  <p><img src="logo.svg" alt="" width="18" height="18"> Transmute runs entirely in your browser. Built on Mediabunny, FFmpeg.wasm, pdf.js, pdf-lib, SheetJS, mammoth and friends.</p>
+  <p>Transmute is a free, open-source tool by <a href="https://xan.gripe/k3/">k3</a>. It runs entirely in your browser, built on Mediabunny, FFmpeg.wasm, pdf.js, pdf-lib, SheetJS, mammoth and friends.</p>
+  <p>Need a cutout instead? <a href="https://xan.gripe/bg-remover/">Peel</a> removes image backgrounds on your device too.</p>
 </footer>
 
 <div id="dropOverlay" class="overlay" hidden><div>Drop to add files</div></div>
@@ -247,7 +242,7 @@
       <div class="bar"><i></i></div>
     </div>
     <div class="to">
-      <span class="arrow" aria-hidden="true">→</span>
+      <svg class="arrow" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
       <select class="fmt" aria-label="Output format"></select>
     </div>
     <div class="act">

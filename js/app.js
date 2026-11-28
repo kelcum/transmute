@@ -102,7 +102,7 @@ function addFiles(files) {
     };
     job.el = rowTpl.content.firstElementChild.cloneNode(true);
     const badge = $(".badge", job.el);
-    badge.textContent = inExt === "tar.gz" ? "TGZ" : inExt ? inExt.toUpperCase() : "?";
+    badge.textContent = inExt === "tar.gz" ? "TGZ" : inExt ? inExt.toUpperCase() : (job.file.name.match(/\.([a-z0-9]{1,5})$/i)?.[1].toUpperCase() || "?");
     badge.dataset.cat = inExt ? FORMATS[inExt].cat : "none";
     $(".name", job.el).textContent = file.name;
     $(".name", job.el).title = file.name;
@@ -281,10 +281,10 @@ $("#downloadAll").addEventListener("click", async () => {
 const shots = mountScreenshots($("#shotsRoot"));
 const splitJoin = mountSplitJoin($("#splitRoot"));
 const VIEWS = {
-  convert: { el: $("#convertView"), title: "Transmute — free file converter" },
-  pdf: { el: $("#pdfView"), title: "PDF tools — Transmute", onEnter: (sub) => routePdf(sub), files: pdfFiles },
-  shots: { el: $("#shotsView"), title: "Screenshots — Transmute", files: shots.addFiles },
-  split: { el: $("#splitView"), title: "Split files — Transmute", files: splitJoin.addFiles },
+  convert: { el: $("#convertView"), title: "Transmute · free file converter that runs in your browser" },
+  pdf: { el: $("#pdfView"), title: "PDF tools · Transmute", onEnter: (sub) => routePdf(sub), files: pdfFiles },
+  shots: { el: $("#shotsView"), title: "Video to screenshots · Transmute", files: shots.addFiles },
+  split: { el: $("#splitView"), title: "Split and join files · Transmute", files: splitJoin.addFiles },
 };
 let currentView = "convert";
 function route() {
